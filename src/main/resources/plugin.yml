@@ -6,6 +6,6 @@ description: Exposes a console/RCON command that returns tab completions for a p
 
 commands:
   tabcomplete:
-    description: Returns tab completions for a partial command string
-    usage: /<command> <partial command>
+    description: "Returns tab completions for a partial command string. Example: /tabcomplete give @p"
+    usage: "/<command> <partial command...>"
     aliases: [tc]

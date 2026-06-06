@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//tmp/com/destroystokyo/paper/brigadier/**)",
+      "Read(//private/tmp/com/destroystokyo/paper/brigadier/**)",
+      "Bash(find /tmp -type f -name \"*.java\" | xargs grep -l \"tabComplete\\\\|getDispatcher\\\\|Commands\" | grep -E \"command|brigadier\")",
+      "Read(//private/tmp/**)",
+      "Bash(find /tmp -type f -path \"*/io/papermc/paper/command/brigadier/*.java\" -o -path \"*/io/papermc/paper/command/*.java\")",
+      "Read(//tmp/io/papermc/paper/command/brigadier/**)",
+      "Read(//private/tmp/io/papermc/paper/command/brigadier/**)",
+      "Bash(curl -s \"https://plugins.gradle.org/m2/io/papermc/paperweight/io.papermc.paperweight.userdev.gradle.plugin/maven-metadata.xml\")",
+      "Bash(curl -s \"https://repo.papermc.io/repository/maven-public/io/papermc/paperweight/paperweight-userdev/1.7.3-SNAPSHOT/maven-metadata.xml\")",
+      "Bash(python3 -c \"import sys; data=sys.stdin.read\\(\\); print\\(data[:500]\\)\")"
+    ]
+  }
+}
