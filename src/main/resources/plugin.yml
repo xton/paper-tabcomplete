@@ -6,6 +6,10 @@ description: Exposes a console/RCON command that returns tab completions for a p
 
 commands:
   tabcomplete:
-    description: "Returns tab completions for a partial command string. Example: /tabcomplete give @p"
+    description: "Returns tab completions for a partial command string. Use trailing - for trailing space. Example: /tabcomplete gamemode -"
     usage: "/<command> <partial command...>"
     aliases: [tc]
+  cmdusage:
+    description: "Returns usage syntax for a command. Example: /cmdusage gamemode"
+    usage: "/<command> <command name>"
+    aliases: [cu]
