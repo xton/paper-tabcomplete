@@ -177,7 +177,10 @@ public class TabCompletePlugin extends JavaPlugin {
             effectiveArgs = java.util.Arrays.copyOf(args, args.length - 1);
             trailingSpace = " ";
         }
-        String partial = String.join(" ", effectiveArgs) + trailingSpace;
+        // A lone "-" (no real command parts) means "request root completions" —
+        // the partial must be "" rather than " ", since Brigadier suggests by
+        // prefix-matching the remaining string and no command name starts with a space.
+        String partial = effectiveArgs.length == 0 ? "" : String.join(" ", effectiveArgs) + trailingSpace;
 
         try {
             Object source = createSourceStack.invoke(nmsServer);
